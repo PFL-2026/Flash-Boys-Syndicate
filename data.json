@@ -6,6 +6,93 @@
  ],
  "bets": [
   {
+   "id": "bmx6qgasjv5g5",
+   "createdAt": 1796242500000,
+   "players": [
+    "Cowles",
+    "Jacques",
+    "Des"
+   ],
+   "stake": 75,
+   "legs": [
+    {
+     "name": "Cowles",
+     "pick": "Arsenal to win. Cashed out",
+     "odds": "1.357",
+     "fixture": null,
+     "outcome": null,
+     "result": "won"
+    },
+    {
+     "name": "Jacques",
+     "pick": "Aston Villa win",
+     "odds": "1.83",
+     "fixture": {
+      "lg": "en.1",
+      "date": "2026-12-02",
+      "home": "Aston Villa",
+      "away": "Everton"
+     },
+     "outcome": "H",
+     "result": "open"
+    },
+    {
+     "name": "Des",
+     "pick": "Barnes to score any time",
+     "odds": "3.25",
+     "fixture": null,
+     "outcome": null,
+     "result": "won"
+    }
+   ]
+  },
+  {
+   "id": "bmx6q9bcoj7er",
+   "createdAt": 1795878000000,
+   "players": [
+    "Cowles",
+    "Jacques",
+    "Des"
+   ],
+   "stake": 75,
+   "legs": [
+    {
+     "name": "Des",
+     "pick": "Leeds Coventry +2.5",
+     "odds": "1.72",
+     "fixture": null,
+     "outcome": null,
+     "result": "won"
+    },
+    {
+     "name": "Jacques",
+     "pick": "Man Utd win",
+     "odds": "3",
+     "fixture": {
+      "lg": "en.1",
+      "date": "2026-11-28",
+      "home": "Man Utd",
+      "away": "Brentford"
+     },
+     "outcome": "H",
+     "result": "open"
+    },
+    {
+     "name": "Cowles",
+     "pick": "Birmingham win",
+     "odds": "1.48",
+     "fixture": {
+      "lg": "en.2",
+      "date": "2026-11-28",
+      "home": "Birmingham",
+      "away": "Bolton"
+     },
+     "outcome": "H",
+     "result": "open"
+    }
+   ]
+  },
+  {
    "id": "bmx6qd4ax73p7",
    "createdAt": 1795264200000,
    "players": [
@@ -50,52 +137,6 @@
       "date": "2026-11-21",
       "home": "Sheff Utd",
       "away": "Watford"
-     },
-     "outcome": "H",
-     "result": "open"
-    }
-   ]
-  },
-  {
-   "id": "bmx6q9bcoj7er",
-   "createdAt": 1795878000000,
-   "players": [
-    "Cowles",
-    "Jacques",
-    "Des"
-   ],
-   "stake": 75,
-   "legs": [
-    {
-     "name": "Des",
-     "pick": "Leeds Coventry +2.5",
-     "odds": "1.72",
-     "fixture": null,
-     "outcome": null,
-     "result": "won"
-    },
-    {
-     "name": "Jacques",
-     "pick": "Man Utd win",
-     "odds": "3",
-     "fixture": {
-      "lg": "en.1",
-      "date": "2026-11-28",
-      "home": "Man Utd",
-      "away": "Brentford"
-     },
-     "outcome": "H",
-     "result": "open"
-    },
-    {
-     "name": "Cowles",
-     "pick": "Birmingham win",
-     "odds": "1.48",
-     "fixture": {
-      "lg": "en.2",
-      "date": "2026-11-28",
-      "home": "Birmingham",
-      "away": "Bolton"
      },
      "outcome": "H",
      "result": "open"
@@ -331,5 +372,5 @@
   }
  ],
  "lineups": {},
- "updatedAt": 1796252506378
+ "updatedAt": 1796252654756
 }
