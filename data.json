@@ -34,7 +34,7 @@
       "away": "Everton"
      },
      "outcome": "H",
-     "result": "open"
+     "result": "won"
     },
     {
      "name": "Des",
@@ -372,5 +372,5 @@
   }
  ],
  "lineups": {},
- "updatedAt": 1796252654756
+ "updatedAt": 1796253255385
 }
