@@ -6,6 +6,57 @@
  ],
  "bets": [
   {
+   "id": "bmx6qd4ax73p7",
+   "createdAt": 1795264200000,
+   "players": [
+    "Cowles",
+    "Jacques",
+    "Des"
+   ],
+   "stake": 75,
+   "legs": [
+    {
+     "name": "Des",
+     "pick": "Bournemouth win",
+     "odds": "1.9",
+     "fixture": {
+      "lg": "en.1",
+      "date": "2026-11-21",
+      "home": "Bournemouth",
+      "away": "Nott’m Forest"
+     },
+     "outcome": "H",
+     "result": "open"
+    },
+    {
+     "name": "Jacques",
+     "pick": "Aston Villa win",
+     "odds": "1.75",
+     "fixture": {
+      "lg": "en.1",
+      "date": "2026-11-21",
+      "home": "Aston Villa",
+      "away": "Sunderland"
+     },
+     "outcome": "H",
+     "result": "open"
+    },
+    {
+     "name": "Cowles",
+     "pick": "Sheff Utd win",
+     "odds": "1.55",
+     "fixture": {
+      "lg": "en.2",
+      "date": "2026-11-21",
+      "home": "Sheff Utd",
+      "away": "Watford"
+     },
+     "outcome": "H",
+     "result": "open"
+    }
+   ]
+  },
+  {
    "id": "bmx6q9bcoj7er",
    "createdAt": 1795878000000,
    "players": [
@@ -280,5 +331,5 @@
   }
  ],
  "lineups": {},
- "updatedAt": 1796252380143
+ "updatedAt": 1796252506378
 }
