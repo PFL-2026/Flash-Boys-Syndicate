@@ -13,7 +13,7 @@
     "Jacques",
     "Des"
    ],
-   "stake": 50,
+   "stake": 75,
    "legs": [
     {
      "name": "Des",
@@ -280,5 +280,5 @@
   }
  ],
  "lineups": {},
- "updatedAt": 1796252328889
+ "updatedAt": 1796252380143
 }
