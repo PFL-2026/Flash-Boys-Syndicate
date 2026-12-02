@@ -139,7 +139,7 @@
       "away": "Watford"
      },
      "outcome": "H",
-     "result": "open"
+     "result": "won"
     }
    ]
   },
@@ -372,5 +372,5 @@
   }
  ],
  "lineups": {},
- "updatedAt": 1796253281174
+ "updatedAt": 1796253285399
 }
