@@ -88,7 +88,7 @@
       "away": "Bolton"
      },
      "outcome": "H",
-     "result": "open"
+     "result": "won"
     }
    ]
   },
@@ -372,5 +372,5 @@
   }
  ],
  "lineups": {},
- "updatedAt": 1796253255385
+ "updatedAt": 1796253281174
 }
