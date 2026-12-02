@@ -277,7 +277,7 @@
       "away": "Millwall"
      },
      "outcome": "H",
-     "result": "open"
+     "result": "won"
     },
     {
      "name": "Jacques",
@@ -372,5 +372,5 @@
   }
  ],
  "lineups": {},
- "updatedAt": 1796253285399
+ "updatedAt": 1796253329398
 }
