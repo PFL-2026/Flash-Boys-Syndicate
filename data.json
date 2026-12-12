@@ -34,7 +34,7 @@
       "away": "Leeds"
      },
      "outcome": "D",
-     "result": "open"
+     "result": "won"
     },
     {
      "name": "Des",
@@ -418,5 +418,5 @@
   }
  ],
  "lineups": {},
- "updatedAt": 1797094855983
+ "updatedAt": 1797094861653
 }
