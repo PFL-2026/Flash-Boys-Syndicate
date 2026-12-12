@@ -6,6 +6,42 @@
  ],
  "bets": [
   {
+   "id": "bmxkol9rb3fmf",
+   "createdAt": 1797096053927,
+   "players": [
+    "Cowles",
+    "Jacques",
+    "Des"
+   ],
+   "stake": 80,
+   "legs": [
+    {
+     "name": "Cowles",
+     "pick": "Chesterfield to beat Cheltenham",
+     "odds": "1.44",
+     "fixture": null,
+     "outcome": null,
+     "result": "open"
+    },
+    {
+     "name": "Jacques",
+     "pick": "Villa to win & over 2 goals",
+     "odds": "2.05",
+     "fixture": null,
+     "outcome": null,
+     "result": "open"
+    },
+    {
+     "name": "Des",
+     "pick": "Leeds -1",
+     "odds": "2.10",
+     "fixture": null,
+     "outcome": null,
+     "result": "open"
+    }
+   ]
+  },
+  {
    "id": "bmxknvlf2z6nl",
    "createdAt": 1797087600000,
    "players": [
@@ -418,5 +454,5 @@
   }
  ],
  "lineups": {},
- "updatedAt": 1797094866129
+ "updatedAt": 1797096053928
 }
