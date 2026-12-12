@@ -47,7 +47,7 @@
       "away": "Newcastle"
      },
      "outcome": "A",
-     "result": "open"
+     "result": "won"
     }
    ]
   },
@@ -418,5 +418,5 @@
   }
  ],
  "lineups": {},
- "updatedAt": 1797094861653
+ "updatedAt": 1797094866129
 }
