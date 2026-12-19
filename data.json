@@ -47,7 +47,7 @@
       "away": "Fulham"
      },
      "outcome": "H",
-     "result": "open"
+     "result": "won"
     }
    ]
   },
@@ -500,5 +500,5 @@
   }
  ],
  "lineups": {},
- "updatedAt": 1797700245049
+ "updatedAt": 1797700247743
 }
