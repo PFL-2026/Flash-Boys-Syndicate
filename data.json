@@ -26,7 +26,7 @@
       "away": "QPR"
      },
      "outcome": "H",
-     "result": "open"
+     "result": "won"
     },
     {
      "name": "Jacques",
@@ -500,5 +500,5 @@
   }
  ],
  "lineups": {},
- "updatedAt": 1797700236051
+ "updatedAt": 1797700245049
 }
