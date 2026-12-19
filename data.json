@@ -6,6 +6,52 @@
  ],
  "bets": [
   {
+   "id": "bmxuoazo2wjqx",
+   "createdAt": 1797688800000,
+   "players": [
+    "Cowles",
+    "Jacques",
+    "Des"
+   ],
+   "stake": 75,
+   "legs": [
+    {
+     "name": "Cowles",
+     "pick": "Wrexham win",
+     "odds": "2.45",
+     "fixture": {
+      "lg": "en.2",
+      "date": "2026-12-19",
+      "home": "Wrexham",
+      "away": "QPR"
+     },
+     "outcome": "H",
+     "result": "open"
+    },
+    {
+     "name": "Jacques",
+     "pick": "City to win +2.5 goals",
+     "odds": "1.58",
+     "fixture": null,
+     "outcome": null,
+     "result": "won"
+    },
+    {
+     "name": "Des",
+     "pick": "Leeds win",
+     "odds": "1.86",
+     "fixture": {
+      "lg": "en.1",
+      "date": "2026-12-19",
+      "home": "Leeds",
+      "away": "Fulham"
+     },
+     "outcome": "H",
+     "result": "open"
+    }
+   ]
+  },
+  {
    "id": "bmxkol9rb3fmf",
    "createdAt": 1797096053927,
    "players": [
@@ -454,5 +500,5 @@
   }
  ],
  "lineups": {},
- "updatedAt": 1797097063554
+ "updatedAt": 1797700236051
 }
