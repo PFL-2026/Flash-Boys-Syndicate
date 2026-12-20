@@ -29,7 +29,7 @@
      "odds": "1.72",
      "fixture": null,
      "outcome": null,
-     "result": "open"
+     "result": "won"
     },
     {
      "name": "Des",
@@ -536,5 +536,5 @@
   }
  ],
  "lineups": {},
- "updatedAt": 1797781546231
+ "updatedAt": 1797781548761
 }
