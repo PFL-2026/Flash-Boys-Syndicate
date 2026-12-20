@@ -37,7 +37,7 @@
      "odds": "1.525",
      "fixture": null,
      "outcome": null,
-     "result": "open"
+     "result": "won"
     }
    ]
   },
@@ -536,5 +536,5 @@
   }
  ],
  "lineups": {},
- "updatedAt": 1797781548761
+ "updatedAt": 1797781550757
 }
