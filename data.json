@@ -6,6 +6,42 @@
  ],
  "bets": [
   {
+   "id": "bmxw0poatxxqw",
+   "createdAt": 1797781542725,
+   "players": [
+    "Cowles",
+    "Jacques",
+    "Des"
+   ],
+   "stake": 75,
+   "legs": [
+    {
+     "name": "Cowles",
+     "pick": "Forest +2.5",
+     "odds": "3.6",
+     "fixture": null,
+     "outcome": null,
+     "result": "open"
+    },
+    {
+     "name": "Jacques",
+     "pick": "Brighton +2.5",
+     "odds": "1.72",
+     "fixture": null,
+     "outcome": null,
+     "result": "open"
+    },
+    {
+     "name": "Des",
+     "pick": "Palace +1",
+     "odds": "1.525",
+     "fixture": null,
+     "outcome": null,
+     "result": "open"
+    }
+   ]
+  },
+  {
    "id": "bmxuoazo2wjqx",
    "createdAt": 1797688800000,
    "players": [
@@ -500,5 +536,5 @@
   }
  ],
  "lineups": {},
- "updatedAt": 1797700247743
+ "updatedAt": 1797781542726
 }
