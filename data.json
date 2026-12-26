@@ -6,6 +6,57 @@
  ],
  "bets": [
   {
+   "id": "bmy4l8edl8uxo",
+   "createdAt": 1798297200000,
+   "players": [
+    "Cowles",
+    "Jacques",
+    "Des"
+   ],
+   "stake": 108,
+   "legs": [
+    {
+     "name": "Cowles",
+     "pick": "Wolves win",
+     "odds": "1.54",
+     "fixture": {
+      "lg": "en.2",
+      "date": "2026-12-26",
+      "home": "Wolves",
+      "away": "Swansea"
+     },
+     "outcome": "H",
+     "result": "open"
+    },
+    {
+     "name": "Jacques",
+     "pick": "Everton win",
+     "odds": "1.90",
+     "fixture": {
+      "lg": "en.1",
+      "date": "2026-12-26",
+      "home": "Everton",
+      "away": "Sunderland"
+     },
+     "outcome": "H",
+     "result": "open"
+    },
+    {
+     "name": "Des",
+     "pick": "Brighton win",
+     "odds": "1.875",
+     "fixture": {
+      "lg": "en.1",
+      "date": "2026-12-26",
+      "home": "Fulham",
+      "away": "Brighton"
+     },
+     "outcome": "A",
+     "result": "open"
+    }
+   ]
+  },
+  {
    "id": "bmxw0poatxxqw",
    "createdAt": 1797781542725,
    "players": [
@@ -536,5 +587,5 @@
   }
  ],
  "lineups": {},
- "updatedAt": 1797781550757
+ "updatedAt": 1798299738059
 }
