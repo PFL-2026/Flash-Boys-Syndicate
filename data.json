@@ -26,7 +26,7 @@
       "away": "Nott’m Forest"
      },
      "outcome": "H",
-     "result": "open"
+     "result": "won"
     },
     {
      "name": "Jacques",
@@ -628,5 +628,5 @@
   }
  ],
  "lineups": {},
- "updatedAt": 1798664606078
+ "updatedAt": 1798664611267
 }
