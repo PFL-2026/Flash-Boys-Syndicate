@@ -26,7 +26,7 @@
       "away": "Swansea"
      },
      "outcome": "H",
-     "result": "open"
+     "result": "lost"
     },
     {
      "name": "Jacques",
@@ -587,5 +587,5 @@
   }
  ],
  "lineups": {},
- "updatedAt": 1798299738059
+ "updatedAt": 1798664321166
 }
