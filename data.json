@@ -6,6 +6,52 @@
  ],
  "bets": [
   {
+   "id": "bmyenyyhbl4r5",
+   "createdAt": 1798902000000,
+   "players": [
+    "Cowles",
+    "Jacques",
+    "Des"
+   ],
+   "stake": 91.33,
+   "legs": [
+    {
+     "name": "Des",
+     "pick": "Sunderland vs Hull +1.5 goals",
+     "odds": "1.5",
+     "fixture": null,
+     "outcome": null,
+     "result": "lost"
+    },
+    {
+     "name": "Jacques",
+     "pick": "Brentford win",
+     "odds": "1.54",
+     "fixture": {
+      "lg": "en.1",
+      "date": "2027-01-02",
+      "home": "Brentford",
+      "away": "Crystal Palace"
+     },
+     "outcome": "H",
+     "result": "open"
+    },
+    {
+     "name": "Cowles",
+     "pick": "Nott’m Forest win",
+     "odds": "1.9",
+     "fixture": {
+      "lg": "en.1",
+      "date": "2027-01-02",
+      "home": "Nott’m Forest",
+      "away": "Fulham"
+     },
+     "outcome": "H",
+     "result": "open"
+    }
+   ]
+  },
+  {
    "id": "bmyamgscdf4x2",
    "createdAt": 1798659000000,
    "players": [
@@ -628,5 +674,5 @@
   }
  ],
  "lineups": {},
- "updatedAt": 1798664611267
+ "updatedAt": 1798908998161
 }
