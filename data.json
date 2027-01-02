@@ -34,7 +34,7 @@
       "away": "Crystal Palace"
      },
      "outcome": "H",
-     "result": "open"
+     "result": "won"
     },
     {
      "name": "Cowles",
@@ -674,5 +674,5 @@
   }
  ],
  "lineups": {},
- "updatedAt": 1798908998161
+ "updatedAt": 1798909002935
 }
